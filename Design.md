@@ -1,2 +1,2 @@
-[[public/project/project2UML.png]]
+[[/public/project/project2.class.violet.html]]
 
