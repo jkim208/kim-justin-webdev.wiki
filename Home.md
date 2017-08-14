@@ -9,9 +9,12 @@ Web development
 c. Links  
   i.    Root to the hosted environment on Heroku (or AWS, or OpenShift)
 
-        https://kim-justin-webdev.herokuapp.com/
+        http://kim-justin-webdev.herokuapp.com/
 
   ii.   Link to your project (you might need to come back to this) 
   
+        http://kim-justin-webdev.herokuapp.com/project/index.html#!/
   
-  iii.  Link to your assignment (you might need to come back to this)
+  iii.  Link to your assignment 
+
+        https://kim-justin-webdev.herokuapp.com/assignment/index.html#!/
